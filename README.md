@@ -2,7 +2,7 @@
 
 用于从客户资料出发，批量筛选对标笔记，按事实最小改写，再整理图片并按文配图。换客户只换资料，无需重做 Skill。
 
-## 包含8个 Skill
+## 包含9个 Skill
 
 | 顺序 | Skill | 工作内容 |
 |---|---|---|
@@ -14,6 +14,7 @@
 | 6 | xhs-copy-delivery | 按十列标准交付飞书，自动组合完整复制列，回读验证 |
 | 8 | xhs-demand-post | 从模板库匹配大字报需求帖，正文留空，每条6—10个话题；先交Excel审核，再独立匹配评论 |
 | 7 | xhs-food-image-planning | 全量整理原图，按已确认正文选3—5张配图 |
+| 9 | xhs-brand-note-batch | 商家给齐资料、对标截图、评价截图、门店实拍四个文件夹，整批1:1改写品宣贴／口碑贴，每篇配5—6张不重复实拍，出检查页和xlsx |
 
 不包含已弃用的看图原创和旧版流程总入口。也不包含自动采集工具、飞书连接器或自动发布功能；飞书交付Skill使用宿主已有的连接能力。
 
@@ -33,7 +34,7 @@ npx -y skills add jasonwong363/xhs-food-team-skills -g --all
 
 也可以从仓库页面选择 Code → Download ZIP。ZIP解压后进入其上级目录，按实际文件夹名执行 `npx -y skills add ./xhs-food-team-skills-main --all`。如目录重名，先检查版本，不覆盖已有修改。
 
-重新开启客户端会话后，检查能否看到上表8个名称。无需安装本包制作时使用的 dbs-skill-maker。
+重新开启客户端会话后，检查能否看到上表9个名称。无需安装本包制作时使用的 dbs-skill-maker。
 
 脚本可选依赖：Python 3.10+、Pillow、openpyxl。只有执行本地图片或表格脚本才需要：
 
